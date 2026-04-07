@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<style>
+		body{
+			margin: 0;
+			padding: 0;
+		}
+		.navbar{
+			width: 100%;
+			height: 60px;
+			background-color: black;
+			display: flex;
+		}
+		.logo{
+			width: 100%;
+		}
+		.imgbox{
+			width: 100px;
+			height: 25px;
+			background-color: lime;
+			margin-top: 20px;
+		}
+		.search{
+			height: 35px;
+			width: 350px;
+			border-bottom-left-radius: 6px;
+			border-top-left-radius: 6px;
+			cursor: text;
+			position: absolute;
+			top: 10px;
+			left: 360px;
+			border: none;
+		}
+		.navbar button{
+			height: 37px;
+			width: 40px;
+			background-color: yellow;
+			font-size: 12px;
+			border: none;
+			padding: 0;
+			cursor: pointer;
+			border-bottom-right-radius: 6px;
+			border-top-right-radius: 6px;
+			position: absolute;
+			top: 10px;
+			left: 714px;
+		}
+		.navbar button:hover{
+			opacity: 0.9;
+		}
+		.Language{
+			width: 50px;
+			height: 59px;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			color: white;
+			font-size: 17px;
+			cursor: pointer;
+			box-sizing: border-box;
+			border-radius: 5px;
+			position: absolute;
+			left: 780px;
+			
+		}
+		.Language:hover{
+			border: 1px solid white;
+		}
+		.Language div{
+			display: none;
+			background-color: gray;
+			width: 160px;
+			height: 300px;
+			position: absolute;
+			top: 100%;
+			left: 0;
+			border: 3px ridge gray;
+			cursor: default;
+			overflow: auto;
+		}
+		.Language:hover div{
+  				display: block;
+		}
+		 input{
+			cursor: pointer;
+		}
+		ol li{
+			cursor: pointer;
+		}
+	</style>
+</head>
+<body>
+<nav class="navbar">
+	<div class="imgbox"><img class="logo" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKY8W-m3gCpB6ppQcxGq-GuWJd_71Hu2ckig&s"></div>
+	<input class="search" type="text" name="search box" placeholder="Search Amazon.in">
+	<button>Search</button>
+	<div class="Language">EN.-><div>
+		<ol>
+		<label>
+			<li>
+			<input type="radio" name="Language" value="English">English
+			</li>
+		</label>
+		<br>
+		<label>
+			<li>
+			<input type="radio" name="Language" value="Hindi">Hindi
+			</li>
+		</label>
+		<br>
+		<label>
+			<li>
+			<input type="radio" name="Language" value="Bengali">Bengali
+			</li>
+		</label><br>
+		<label>
+			<li>
+			<input type="radio" name="Language" value="Telugu">Telugu
+			</li>
+		</label>
+		<br>
+		<label>
+			<li>
+			<input type="radio" name="Language" value="Marathi">Marathi
+			</li>
+		</label>
+		<br>
+		<label>
+			<li>
+			<input type="radio" name="Language" value="Tamil">Tamil
+			</li>
+		</label>
+		<br>
+		<label>
+			<li>
+			<input type="radio" name="Language" value="Gujarati">Gujarati
+			</li>
+		</label>
+		<br>
+		<label>
+			<li>
+			<input type="radio" name="Language" value="Punjabi">Punjabi
+			</li>
+		</label>
+		<br>
+		<label>
+			<li>
+			<input type="radio" name="Language" value="Malayalam">Malayalam
+			</li>
+		</label>
+		<br>
+		<label>
+			<li>
+			<input type="radio" name="Language" value="Kannada">Kannada
+			</li>
+		</label>
+			</ol>
+	</div></div>
+</nav>
+</body>
+</html>
